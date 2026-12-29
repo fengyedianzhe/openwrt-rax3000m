@@ -269,3 +269,8 @@ CONFIG_PACKAGE_luci-app-ttyd=m
 CONFIG_PACKAGE_luci-app-upnp=m
 CONFIG_PACKAGE_luci-app-quickstart=m
 CONFIG_PACKAGE_luci-app-bandix=m
+
+### WireGuard
+CONFIG_PACKAGE_kmod-wireguard=y
+CONFIG_PACKAGE_wireguard-tools=y
+CONFIG_PACKAGE_luci-proto-wireguard=y
